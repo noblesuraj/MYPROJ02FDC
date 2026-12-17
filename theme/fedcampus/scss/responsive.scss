@@ -1,0 +1,87 @@
+// Small devices (landscape phones, 576px and up)
+@media (min-width: 576px) {
+    #page.drawers .main-inner {
+        margin-top: 0.25rem;
+        min-height: 70vh;
+    }
+}
+// Medium devices (tablets, 768px and up)
+@media (min-width: 768px) {
+    .pagelayout-standard, body.limitedwidth {
+        #page.drawers {
+            .main-inner, .footer-popover {
+                max-width: 100%;
+            }
+        }
+    }
+    #page.drawers {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        .main-inner {
+            padding: 1.5rem 0;
+        }
+    }
+    body.limitedwidth #page.drawers .footer-popover {
+        max-width: none;
+    }
+    .pagelayout-standard #page.drawers .footer-popover, body.limitedwidth #page.drawers .footer-popover {
+        width: auto;
+        border-radius: 0;
+    }
+}
+// Large devices (desktops, 992px and up)
+@media (min-width: 992px) {
+    .drawer-left, .drawer-right {
+        top: 82px;
+        height: calc(100vh - 82px);
+    }    
+}
+// Extra large devices (large desktops, 1200px and up)
+@media (min-width: 1200px) {
+}
+// Extra large devices (large desktops, 1600px and up)
+@media (min-width: 1600px) {
+}
+
+// Large devices (desktops, less than 1200px)
+@media (max-width: 1199.98px) {
+}
+// Medium devices (tablets, less than 992px)
+@media (max-width: 991.98px) {
+}
+// Small devices (landscape phones, less than 768px)
+@media (max-width: 767.98px) {
+    #page-footer {
+    margin-left: 0rem !important;
+    margin-right: 0rem !important;
+    }
+    .mainmenu-container {
+        top: 80px;
+        height: calc(100% - 80px);
+    }
+    #page.drawers {
+        margin-top: 80px;
+    }
+    .global-container.active {
+        padding-left: 70px;
+    }
+
+}
+// Extra small devices (portrait phones, less than 576px)
+@media (max-width: 575.98px) {
+}
+
+// Small devices (landscape phones, 576px and up)
+@media (min-width: 576px) and (max-width: 767.98px) {
+}
+// Medium devices (tablets, 768px and up)
+@media (min-width: 768px) and (max-width: 991.98px) {
+}
+// Large devices (desktops, 992px and up)
+@media (min-width: 992px) and (max-width: 1199.98px) {
+}
+// Extra large devices (large desktops, 1200px and up)
+@media (min-width: 1200px) {
+    // #page.drawers { max-width: 1280px; margin-left: auto; margin-right:auto;}
+}
+

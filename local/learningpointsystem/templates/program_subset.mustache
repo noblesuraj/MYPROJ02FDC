@@ -1,0 +1,39 @@
+<div id="subsetaccordion" class="courseset-accordion">
+<div class="card"  id="{{subset_id}}">    
+    <div class="card-header" id="heading-{{subset_id}}">
+        <h5 class="mb-0 collapsed" data-toggle="collapse" data-target="#collapse-{{subset_id}}" aria-expanded="false" aria-controls="collapse-{{subset_id}}">     
+            <div class="form-inline">
+                <div class="form-group">
+                    <label for="name_{{subset_id}}">Subset name:</label>
+                    <input type="text" class="form-control " name="set[{{subset_id}}][name]" id="name_{{subset_id}}" value="" size="">
+                    <input type="hidden" class="form-control " name="subset[{{subset_id}}][parentsetid]" id="name_{{subset_id}}" value="{{setid}}" size="">
+                    <input type="hidden" name="programsets[]" value="{{subset_id}}">
+                </div>
+                <div class="checkbox">
+                    <label><input class="form-check-input" type="checkbox" name="set[{{subset_id}}][mandatory]" value="1"> Mandatory</label>
+                </div>
+            </div>
+            <a href="#" set-id={{subset_id}}  title= "Remove Set" class="removeset text-danger" ><i class="fa fa-trash-o" aria-hidden="true"></i></a>
+        </h5>
+    </div>
+    <div id="collapse-{{subset_id}}" class="collapse" aria-labelledby="heading-{{subset_id}}" data-parent="#subsetaccordion">
+        <div class="card-body">
+            <div class="form-group row fitem set-instruction">
+                <div class="col-md-3">
+                    <label class="col-form-label d-inline" for="name_{{subset_id}}"> Instruction: </label>
+                </div>
+                <div class="col-md-9">
+                    <textarea name="set[{{subset_id}}][instruction]" id="id_instruction" class="form-control"></textarea>
+                </div>
+            </div>
+            <div class="subset_courses-{{subset_id}} mb-3"></div>
+            <div class="row">
+                <div class="col-md-3"></div>
+                <div class="col-md-9">
+                    <button class="btn btn-secondary addcourse" name="addsubsetcourse" type="button" data-toggle="modal" id="subsetcourse" set-id="{{setid}}" subset-id="{{subset_id}}">Add courses</button>
+                </div>
+            </div>            
+            <div class="course_search"></div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,91 @@
+<div id="verticalMainMenu" class="mainmenu-container">       
+    <ul class="menu">
+        
+
+        <li class="{{managetraining}}">
+            <a href="{{{ config.wwwroot }}}/local/learningpointsystem/index.php" class="accountsettingtab">
+                <div class="cus-white-box">
+                    <img src="{{{ config.wwwroot }}}/theme/fedmitosis/pix/managetrainingprogramme.svg" data-toggle="tooltip" data-placement="right" title="Manage Training Program" alt="manage training programme" class="img-fluid">
+                    <h5>Manage Training Program</h5>
+                </div>
+            </a>
+        </li>
+        <li>
+            <a href="{{{ config.wwwroot }}}/local/learningpointsystem/dashboard.php" class="accountsettingtab">
+                <div class="cus-white-box">
+                    <img src="{{{ config.wwwroot }}}/theme/fedmitosis/pix/dashboard.svg" alt="dashboard" class="img-fluid" data-toggle="tooltip" data-placement="right" title="Dashboard">
+                    <h5>Dashboard</h5>
+                </div>
+            </a>
+        </li>
+
+        <li class="courses-dropdown">
+            <a href="javascript:void(0)" class="coursetab" onclick="toggleCoursesDropdown(event)">
+                <div class="cus-white-box">
+                    <img src="{{courses}}" alt="courses" class="img-fluid"data-toggle="tooltip" data-placement="right" title="Courses">
+                    <h5>Courses</h5>
+                    <span class="courses-arrow"></span>
+                </div>
+            </a>
+
+            <ul class="courses-dropdown-menu">
+                <li>
+                    <a href="{{{ config.wwwroot }}}/local/dashboard_manager/index.php">
+                    <img src="{{{ config.wwwroot }}}/theme/fedmitosis/pix/more_to_learn.svg" alt="courses" class="img-fluid" data-toggle="tooltip" data-placement="right" title="{{#str}} dashboard, local_dashboard_manager{{/str}}">
+                        <h5>{{#str}} dashboard, local_dashboard_manager{{/str}}</h5>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="{{{ config.wwwroot }}}/my/courses.php">
+                    <img src="{{{ config.wwwroot }}}/theme/fedmitosis/pix/currently_learning.svg" alt="courses" class="img-fluid" data-toggle="tooltip" data-placement="right" title="Currently Learning">
+                        <h5>Currently Learning</h5>
+                    </a>
+                </li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="{{{ config.wwwroot }}}/my/index.php" class="calendartab">
+                <div class="cus-white-box">
+                    <img src="{{{ config.wwwroot }}}/theme/fedmitosis/pix/calendaricon.svg" alt="calendar" class="img-fluid" data-toggle="tooltip" data-placement="right" title="Calendar">
+                    <h5>Calendar</h5>
+                </div>
+            </a>
+        </li>
+
+        <li>
+            <a href="{{{ config.wwwroot }}}/user/files.php" class="privatefilestab">
+                <div class="cus-white-box">
+                    <img src="{{{ config.wwwroot }}}/theme/fedmitosis/pix/private.svg" alt="Account Setting" class="img-fluid" data-toggle="tooltip" data-placement="right" title="Private Files">
+                    <h5>Private Files</h5>
+                </div>
+            </a>
+        </li>
+
+        <li>
+            <a href="{{{ config.wwwroot }}}/user/profile.php" class="accountsettingtab">
+                <div class="cus-white-box">
+                    <img src="{{calendar}}" alt="Account Setting" class="img-fluid" data-toggle="tooltip" data-placement="right" title="Account Settings">
+                    <h5>Account Setting</h5>
+                </div>
+            </a>
+        </li>
+
+    </ul>
+
+    <div class="bottom-mainmenu-menu">
+        <div class="cus-logout-box">           
+            <a href="{{{ logouturl }}}" class="hometab">
+                <div class="cus-white-box">
+                    <img src="{{logout}}" alt="Home" class="img-fluid" data-toggle="tooltip" data-placement="right" title="Logout">
+                    <h5>Logout</h5>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+{{#js}}
+require(['theme_fedmitosis/custom']);
+{{/js}}

@@ -1,0 +1,27 @@
+.path-local-learning_hours .activity-hours-container { margin-top: 30px; }
+.path-local-learning_hours .activity-hours-container .col-md-3 label { font-weight: bold; }
+.path-local-learning_hours .activity-hours-container .form-group.row:not(.femptylabel) .col-md-9.form-inline { flex-direction: column; align-items: unset; }
+.path-local-learning_hours .activity-hours-container .form-group.row:not(.femptylabel) .col-md-9.form-inline > div { display: flex; align-items: center; }
+.path-local-learning_hours .activity-hours-container .activity-box input[type="text"] { min-width: 70px; max-width: 70px; margin-right: 10px; }
+.path-local-learning_hours .learning-hour-table thead { background-color: #cce7ff; }
+  
+@media (max-width: 1199.98px) {
+}
+@media (max-width: 1024px) {
+}
+@media (max-width: 979px) {
+}
+@media (max-width: 768px) {
+}
+@media (max-width: 640px) {
+}
+@media (max-width: 480px) {
+}
+@media (max-width: 420px) {
+}
+@media (max-width: 360px) {
+}
+@media (max-width: 320px) {    
+}
+.path-local-learning_hours form .fitem .col-form-label p { font-weight: 700;}
+.path-local-learning_hours form .fitem .felement fieldset > div { flex-wrap: nowrap !important; align-items: start !important; flex-direction: column;}

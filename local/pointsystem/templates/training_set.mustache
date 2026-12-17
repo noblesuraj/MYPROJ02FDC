@@ -1,0 +1,49 @@
+<div class="card"  id="{{set_id}}">    
+    <div class="card-header" id="heading-{{set_id}}">
+        <h5 class="mb-0 collapsed" data-toggle="collapse" data-target="#collapse-{{set_id}}" aria-expanded="false" aria-controls="collapse-{{set_id}}">     
+            <div class="form-inline">
+                <div class="form-group">
+                    <label for="name_{{set_id}}">Set name:</label>
+                    <input type="text" class="form-control " name="set[{{set_id}}][name]" id="name_{{set_id}}" value="" size="">
+                </div>
+                <div class="checkbox">
+                    <label><input class="form-check-input" type="checkbox" name="set[{{set_id}}][mandatory]" value="1"> Mandatory</label>
+                </div>
+            </div>
+            <a href="#" set-id={{set_id}}  title= "Remove Set" class="removeset text-danger" ><i class="fa fa-trash-o" aria-hidden="true"></i></a>
+        </h5>
+    </div>
+    <div id="collapse-{{set_id}}" class="collapse" aria-labelledby="heading-{{set_id}}" data-parent="#setaccordion">
+        <div class="card-body">
+            <div class="form-group row fitem set-instruction">
+                <div class="col-md-3">
+                    <label class="col-form-label d-inline" for="name_{{set_id}}"> Instruction: </label>
+                </div>
+                <div class="col-md-9">
+                    <textarea name="set[{{set_id}}][instruction]" id="id_instruction" class="form-control"></textarea>
+                </div>
+            </div>
+            <div class="form-group row fitem complete-set-courses">
+                <div class="col-md-3">
+                    <label class="col-form-label d-inline" for="name_{{set_id}}">Complete any course: </label>
+                </div>
+                <div class="col-md-3">
+                    <input type="text" class="form-control " name="set[{{set_id}}][completeany]" id="set[{{set_id}}][completeany]" value="">
+                </div>
+               <div class="col-md-3">
+                    <label class="col-form-label d-inline" for="name_{{set_id}}">Complete total activites: </label>
+                </div>
+                <div class="col-md-3">
+                    <input type="text" class="form-control " name="set[{{set_id}}][completeactivities]" id="set[{{set_id}}][completeactivities]" value="">
+                </div>
+            </div>
+            <div class="set_courses"></div>
+            <div class="row">
+                <div class="col-12 text-right">
+                    <button class="btn btn-secondary addcourse" name="addcourse" type="button" data-toggle="modal" set-id="{{set_id}}">Add courses</button>
+                </div>
+            </div>            
+            <div class="course_search"></div>
+        </div>
+    </div>
+</div>

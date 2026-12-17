@@ -1,0 +1,126 @@
+html[theme="default-dark"] {
+    background: #152B62; background: radial-gradient(216.41% 138.57% at 1.25% 1.46%, #152B62 0%, #13151A 100%); height: auto;
+    h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 { color: #fff;}
+    // a, .btn-link {color: #fff;}
+    .main-header{
+        border-bottom: solid 4px #2C7BE5;
+    }
+    body{
+        font-family: 'Roboto', sans-serif; color: #fff; font-size: 16px; font-weight: 400; background-color: transparent;
+        #region-main, #page.drawers .main-inner {
+            background: transparent;
+        }
+        .mainmenu-container{
+            background: #152B62; background: radial-gradient(216.41% 138.57% at 1.25% 1.46%, #152B62 0%, #13151A 100%);
+        }
+        .main-header{
+            background: #152B62; background: radial-gradient(216.41% 138.57% at 1.25% 1.46%, #152B62 0%, #13151A 100%);
+        }
+        .secondary-navigation .navigation .nav-tabs {
+            background: #152B62; background: radial-gradient(216.41% 138.57% at 1.25% 1.46%, #152B62 0%, #13151A 100%);
+        }
+        .card{ background-color: #fff0; border-color: #fff;}
+        #block-region-content .block {
+            background-color: #fff0; 
+        }
+        .maincalendar .calendarmonth .clickable:hover {
+            background-color: #ededed;
+            color: #333;
+        }
+        .header-button-title{color: #fff;}
+        .popover-region-header-text{
+            color: #333;
+        }
+        .drawer.drawer-right{
+            background: radial-gradient(216.41% 138.57% at 1.25% 1.46%, #152B62 0%, #13151A 100%);
+        }
+        .message-app {
+            background: radial-gradient(216.41% 138.57% at 1.25% 1.46%, #152B62 0%, #13151A 100%);
+            .header-container{ 
+                color: #333;
+                a{color: #fff;}
+            }
+            .day{ color: #fff;}
+        }
+        .course-card{background-color: #fff;}
+        .list-group-item-action:hover,.list-group-item-action:focus {
+            color: #495057;
+            background-color: #fff0;
+        }
+
+        .list-group-item-action:active {
+            color: #1d2125;
+            background-color: #fff0;
+        }
+
+        .list-group-item {
+            background-color: #fff0;
+        }
+
+        .list-group-item.disabled,.list-group-item:disabled {
+            color: #6a737b;
+            background-color: #fff0;
+        }
+
+        .list-group-item.active {
+            color: #fff;
+            background-color: #0f6cbf;
+        }
+        /***** Table *****/
+        .generaltable, .table{color: #fff;}
+        table thead tr {
+            color: #fff;
+        }
+        .generaltable thead .sticky-column, .generaltable tbody tr:nth-of-type(even) {
+            background-color: #fff0;
+        }
+        .generaltable tbody tr:hover , .table-hover tbody tr:hover{
+            color: #fff;
+            background-color: #fff0;
+        }
+        .generaltable .smallicon{ filter: invert(1);}
+        .program-user-report{
+            .generaltable, .table{color: #333;}
+            .table th, .generaltable th {
+                color: #333;
+                padding: 1rem 0.65rem;
+            }
+            .table td, .generaltable td {
+                padding: .65rem;
+            }
+            tbody{
+                    tr{
+                            border-bottom: 4px solid #D7E9FF;
+                    }
+                }
+            .table-striped tbody tr:nth-of-type(odd) {
+                background-color: rgba(0,0,0,.05);
+            }
+            .generaltable.table-sm th, .generaltable.table-sm td {
+                padding: .5rem;
+            }
+            .generaltable {
+                border: 1px solid #dee2e6;
+                color: #fff;
+            }
+            .generaltable th, .generaltable td {
+                border: 1px solid #dee2e6;
+            }
+            table thead tr {
+                color: #fff; font-weight: 500;
+            }
+            table thead tr a{
+                color: #fff
+            }
+            .generaltable .smallicon{
+                width: 12px;
+                height: 12px;
+            }
+            .generaltable tbody tr:nth-of-type(even) {
+                background-color: #fff;
+                color:#13151A;
+            }
+        }
+        /***** End Here *****/
+    }
+}

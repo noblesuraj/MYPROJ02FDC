@@ -1,0 +1,16 @@
+.block_training.block .card-body h5.card-title { border-bottom: none; text-align: right; color: #faa519; font-size: 16px; font-weight: 500; }
+.block_training.block .card-body h5.card-title:before { display: none; }
+.block_training.block .card-body h5.card-title a:before { font-family: FontAwesome; content: "\f1c0"; margin-right: 6px; }
+.block_training.block .card-body h5.card-title a, .block_training.block .card-body h5.card-title a:visited { color: #faa519; text-decoration: underline; }
+.block_training.block .card-body h5.card-title a:hover, .block_training.block .card-body h5.card-title a:active { color: #333; text-decoration: none; }
+.block_training.block .card-body .card-text { padding: 0; }
+.block_training .mytrainig-list { padding: 5px 8px 12px 8px; margin-bottom: 15px; background-color: #cde7ff; }
+.block_training .mytrainig-list > h4 { border-bottom: 1px solid #fff; padding-bottom: 5px; font-size: 20px; color: #000; }
+.mytrainig-list .card { border: none; }
+.mytrainig-list .card-header { border: none; background: none; padding: .5rem .3rem; }
+.mytrainig-list .card-header h5 { font-size: 16px; cursor: pointer; }
+.mytrainig-list .card-header h5 span { font-size: 12px; }
+.mytrainig-list .card-header h5:not(.collapsed) > .fa:before { content: "\f13a" }
+.mytrainig-list .card-header .fa { margin-right: 4px; font-weight: 600; }
+.mytrainig-list ul.course-list { margin: 0 10px 10px 40px; padding: 0; }
+

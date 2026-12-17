@@ -1,0 +1,30 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3171_13831)">
+<rect width="1440" height="1024" fill="url(#paint0_radial_3171_13831)"/>
+<g filter="url(#filter0_f_3171_13831)">
+<circle cx="90" cy="980" r="186" fill="#FDFDFD" fill-opacity="0.1"/>
+</g>
+<g filter="url(#filter1_f_3171_13831)">
+<circle cx="1299.5" cy="50.5" r="399.5" fill="#FDFDFD" fill-opacity="0.1"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_3171_13831" x="-100" y="790" width="380" height="380" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_3171_13831"/>
+</filter>
+<filter id="filter1_f_3171_13831" x="896" y="-353" width="807" height="807" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_3171_13831"/>
+</filter>
+<radialGradient id="paint0_radial_3171_13831" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(17.9999 15.0001) rotate(35.7227) scale(1728.15 2430.21)">
+<stop stop-color="#152B62"/>
+<stop offset="1" stop-color="#13151A"/>
+</radialGradient>
+<clipPath id="clip0_3171_13831">
+<rect width="1440" height="1024" fill="white"/>
+</clipPath>
+</defs>
+</svg>

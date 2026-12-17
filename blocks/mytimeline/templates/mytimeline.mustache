@@ -1,0 +1,19 @@
+{{#noacitvities}}
+<div class="alert alert-info">{{noacitvities}}</div>
+{{/noacitvities}}
+{{#activities}}
+<div class="timeline-item">
+    <span class="activity-icon"></span>
+    <div class="item-box">
+        <h4>{{{icon}}}  {{name}}</h4>   
+        <p>{{# str }} course, core {{/ str }} : {{course}}</p>
+        <span>{{time}} </span>
+        <a href={{url}} class="btn btn-primary">View</a>
+    </div>
+</div>
+{{/activities}}
+{{#js}}
+require(['block_mytimeline/custom'], function(mod) {
+    mod.init();
+});
+{{/js}}

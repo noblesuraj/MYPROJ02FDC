@@ -1,0 +1,39 @@
+{{#courses}}
+{{#course}}
+
+<div><hr><strong>{{course}}</strong></div>
+{{/course}}
+{{#totalitems.length}}
+<p></p>
+<div class="row">
+  <div class="col-md-3">
+  </div>
+<div class="col-md-9">
+<select name="activities[{{setid}}][{{courselist.0.setcourseid}}]">
+<option value=''>Select</option>
+{{#totalitems}}
+<option value={{.}}>{{.}}</option>
+{{/totalitems}}
+</select>
+<p></p>
+<p> <strong>OR </strong> </p>
+</div>
+</div>
+{{/totalitems.length}}
+{{#activities.length}}
+<div class="activity_container1">
+{{#activities}}
+<div class="row">
+    <div class="col-md-3">
+    </div>
+    <div class="col-md-9">
+    <input type="checkbox" name="activities[{{setid}}][{{courseid}}][]" value="{{cmid}}" />
+    {{name}}
+    </div>
+</div>
+{{/activities}}
+</div>
+{{/activities.length}}
+{{/.}}
+{{/.}}
+{{/courses}}

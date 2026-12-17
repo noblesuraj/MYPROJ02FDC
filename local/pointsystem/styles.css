@@ -1,0 +1,90 @@
+.training-setup-container { margin-bottom: 10px; }
+.training-setup-container .nav-tabs { margin-bottom: 0 !important; }
+.training-setup-container .tab-content { padding: 15px; }
+.training-table table th { max-width: 60%; }
+.training-setup-container .set-accordion { margin: 20px 0; }
+.set-accordion .card { margin-bottom: 15px; border: none; }
+.set-accordion .card-header { padding: 0; position: relative; background-color: rgba(233, 236, 239, 1); }
+.set-accordion .card-header > h5 { padding: .4rem 1rem; cursor: pointer; }
+.set-accordion .card-header .form-inline label { margin-right: 5px; }
+.set-accordion .card-header .checkbox label { font-size: 14px; }
+.set-accordion .card-header .removesetedit, .set-accordion .card-header .removeset, .set-accordion .card-header .setmove { position: absolute; right: 10px; top: 15px; }
+.set-accordion .card-header .setmove { right: 35px; color: #888; }
+.set-accordion .card-header .setmove.uparrow { right: 60px; }
+.set-accordion .card-body { background-color: #f2f2f2; }
+.set-accordion .card-body .set-instruction label, .set-accordion .card-body .complete-set-courses label { font-weight: 600; }
+.set-accordion .card-body .set-instruction textarea { width: 90%; }
+.set-accordion .card-body .complete-set-courses input[type="text"] { max-width: 80px; }
+.course_actvitiy_container .course-box { background-color: #fff; border-radius: 5px; padding: 15px; }
+.course_actvitiy_container .course-box .course-box-title { position: relative; border-bottom: 1px solid #ddd; padding-bottom: 6px; margin-bottom: 15px; color: #333; font-size: 18px; font-weight: 600; }
+.course_actvitiy_container .course-box .course-box-title .removesetcourseedit, 
+.course_actvitiy_container .course-box .course-box-title .removesetcourse { position: absolute; right: 5px; }
+.course_actvitiy_container .course-box .course-box-title .coursemove { position: absolute; right: 25px; top: 2px; font-size: 16px; color: #888; }
+.course_actvitiy_container .course-box .course-box-title .coursemove.uparrow { right: 45px; }
+.course_actvitiy_container .course-box .numberofactivityitems { margin-left: 5px; }
+.course_actvitiy_container .course-box .activitiesitemslist { list-style: none; padding: 0; margin: 0; }
+.rulepoints .card-header > h5 { padding: .8rem 1rem; }
+.rulepoints .incompletion-point { text-align: right; }
+.rulepoints .incompletion-point label { color: #FF0000; margin-right: 5px; }
+.rulepoints .incompletion-point input.form-control  { max-width: 80px; display: inline-block; }
+.rulepoints .completion-point-row  { background-color: #fff; padding: 0px 15px; }
+.rulepoints .completion-point-row .heads { background-color: #d4d3d3; }
+.rulepoints .completion-point-row h5 { margin-bottom: 0; font-size: 16px; }
+.rulepoints .completion-point-row .removepointrow, .rulepoints .completion-point-row .deletepointrow { font-size: 18px; }
+.userenrol-btn .btn { margin: 0 10px 0 0 !important; }
+.mytraining-page-title { font-family: 'Roboto', sans-serif; color: #333; margin-bottom: 30px; }
+.mytraining-page-title::after { content: ""; display: inline-block; background-color: #faa519; height: 3px; width: 60px; bottom: 5px; position: relative; }
+.mytraining-page-title h2 { font-size: 30px; font-weight: 700; margin-bottom: 0; }
+.mytraining-page-title h2 > span { font-weight: 400; color: #faa519; }
+.leaderboard-container .userinfoblock { text-align: center; }
+.leaderboard-container .userinfoblock > a { display: inline-block; border-radius: 50px; overflow: hidden; border: 1px solid #ddd; }
+.leaderboard-container .userinfoblock h3 { font-family: "Roboto",sans-serif; font-size: 20px; font-weight: 600; }
+.leaderboard-container .userinfoblock p { margin-bottom: 0; }
+.leaderboard-container .userinfoblock .fa { margin-right: 5px; }
+.leaderboard-container .points-data { font-size: 24px; display: inline-block; background-color: #9c9c9c; padding: 10px 30px; color: #fff; border-radius: 10px; }
+.leaderboard-container .points-data .fa { margin-right: 10px; font-size: 56px; vertical-align: top; }
+.leaderboard-container .points-data > span { display: inline-block; line-height: 28px; }
+.leaderboard-container .training { padding: 10px; background-color: #e8e8e8; margin-top: 10px; text-align: center; }
+.leaderboard-container .training label { font-weight: 600; }
+.leaderboard-container .training-header { font-family: "Roboto",sans-serif; font-size: 16px; font-weight: 400; color: #000; border-bottom: 1px solid #9c9c9c; }
+.leaderboard-container .training-header .first { font-weight: 600; }
+.leaderboard-container .mytrainig-list .card { border: none; background: none; }
+.leaderboard-container .mytrainig-list .card-header { border: none; background: none; padding: .5rem 0; }
+.leaderboard-container .mytrainig-list .card-header h5 { display: inline-block; }
+.leaderboard-container .mytrainig-list .card-header h5:not(.collapsed) > .fa:before { content: "\f13a" }
+.leaderboard-container .mytrainig-list .card-header h5 > .fa { margin-right: 8px; font-size: 18px; font-weight: 600; }
+.leaderboard-container .mytrainig-list .card-header .status-item .fa.fa-check-square-o { color: #faa519; font-weight: 200; }
+.leaderboard-container .mytrainig-list .card-header button.set-instruction { padding: 0; margin-left: 10px; background: none; border: none; color: #e99a17; }
+.leaderboard-container .mytrainig-list .card-header button.set-instruction:focus { outline: none; box-shadow: none; }
+.leaderboard-container .mytrainig-list .card-body { padding: 1rem 1.8rem; }
+.leaderboard-container .mytrainig-list .coursename { font-weight: 600; }
+.leaderboard-container .mytrainig-list .coursename .fa { margin-right: 10px; }
+.leaderboard-container .mytrainig-list ul.activity-list { background-color: #fff; padding: 10px 15px 10px 20px; margin-top: 10px; margin-left: 18px; list-style: none; }
+.leaderboard-container .mytrainig-list .card-header .fa { margin-right: 6px; font-size: 18px; }
+.selecttrainingbox label { font-weight: bold; }
+.myteamearnpoint { font-style: italic; }
+.myteamearnpoint label { font-style: normal; font-size: 24px; font-weight: bold; color: #333; }
+.myteamearnpoint span { color: #faa519; }
+table.mytamtable { background-color: #fff; }
+.myteamleaderboard label { font-weight: bold; }
+
+.myteam-progress { background-color: #fff; }
+.myteam-progress .table { margin-bottom: 0; }
+.myteam-progress .table th { padding: .5rem .4rem; }
+.myteam-progress .table td { padding: 0 .4rem; border-top: 1px dotted #acacac; }
+.myteam-progress .table th  { font-family: 'Roboto', sans-serif; font-size: 16px; font-weight: normal; color: #000; border-top: none; }
+.myteam-progress .teamlevel { border-left: 1px dotted #acacac; display: inline-block; padding: 7px 5px; }
+.myteam-progress table td .teamlevel { margin-left: 0; border-left: none;  }
+.myteam-progress table td table td .teamlevel { margin-left: 25px; border-left: 1px dotted #acacac; }
+.myteam-progress table td table td table td .teamlevel { margin-left: 50px; border-left: 1px dotted #acacac; }
+.myteam-progress table td table td table td table td .teamlevel { margin-left: 75px; border-left: 1px dotted #acacac; }
+.myteam-progress table td table td table td table td table td .teamlevel { margin-left: 100px; border-left: 1px dotted #acacac; }
+.myteam-progress table td table td table td table td table td table td .teamlevel { margin-left: 125px; border-left: 1px dotted #acacac; }
+.myteam-progress table td table td table td table td table td table td table td .teamlevel { margin-left: 150px; border-left: 1px dotted #acacac; }
+.myteam-progress table td table td table td table td table td table td table td table td .teamlevel { margin-left: 175px; border-left: 1px dotted #acacac; }
+.myteam-progress .table td i.fa-sitemap { margin-right: 5px; }
+.myteam-progress .table td i.fa-check { font-size: 16px; color: #679223; }
+.myteam-progress .table td i.fa-times { font-size: 16px; color: #ff0000; }
+.myteam-progress .table td.child-ajax { padding: 0; border: none; }
+.myteam-progress .table td.child-ajax .spinner { width: 20px; height: 20px; margin-top: 10px; margin-bottom: 10px; }
+.myteam-progress .haschild:hover { cursor: pointer; }

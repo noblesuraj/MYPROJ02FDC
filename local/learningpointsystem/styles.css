@@ -1,0 +1,679 @@
+.program-setup-container { margin-bottom: 10px; }
+.program-setup-container .nav-tabs { margin-bottom: 0 !important; }
+.program-setup-container .tab-content { padding: 15px; }
+.program-table table th { max-width: 60%; }
+.program-setup-container .courseset-accordion { margin: 20px 0; }
+.courseset-accordion .card { margin-bottom: 15px; border: none; }
+.courseset-accordion .card-header { padding: 0; position: relative; background-color: rgba(233, 236, 239, 1); }
+.courseset-accordion .card-header > h5 { padding: .4rem 1rem; cursor: pointer; }
+.courseset-accordion .card-header .form-inline label { margin-right: 5px; }
+.courseset-accordion .card-header .checkbox label { font-size: 14px; }
+.courseset-accordion .card-header .removesetedit, .courseset-accordion .card-header .removeset, .courseset-accordion .card-header .setmove { position: absolute; right: 10px; top: 15px; }
+.courseset-accordion .card-header .setmove { right: 35px; color: #888; }
+.courseset-accordion .card-header .setmove.uparrow { right: 60px; }
+.courseset-accordion .card-body { background-color: #f2f2f2; }
+.courseset-accordion .card-body .set-instruction label, .courseset-accordion .card-body .complete-set-courses label { font-weight: 600; }
+.courseset-accordion .card-body .set-instruction textarea { width: 90%; }
+.courseset-accordion .card-body .complete-set-courses input[type="text"] { max-width: 80px; }
+.courseset-accordion .card-body .subsetdata { border: 1px solid #ddd; }
+.courseset-accordion .card-body .addcourse { float: none; }
+.course-actvitiy-box .course-box { background-color: #fff; border-radius: 5px; padding: 15px; }
+.course-actvitiy-box .course-box .course-box-title { position: relative; border-bottom: 1px solid #ddd; padding-bottom: 6px; margin-bottom: 15px; color: #333; font-size: 18px; font-weight: 600; }
+.course-actvitiy-box .course-box .course-box-title .removesetcourseedit,
+.course-actvitiy-box .course-box .course-box-title .removesetcourse { position: absolute; right: 5px; }
+.course-actvitiy-box .course-box .course-box-title .coursemove { position: absolute; right: 25px; top: 2px; font-size: 16px; color: #888; }
+.course-actvitiy-box .course-box .course-box-title .coursemove.uparrow { right: 45px; }
+.course-actvitiy-box .course-box .numberofactivityitems { margin-left: 5px; }
+.course-actvitiy-box .course-box .activitiesitemslist { list-style: none; padding: 0; margin: 0; }
+.rulepoints-box .card-header > h5 { padding: .8rem 1rem; }
+.rulepoints-box .incompletion-point { text-align: right; }
+.rulepoints-box .incompletion-point label { color: #FF0000; margin-right: 5px; }
+.rulepoints-box .incompletion-point input.form-control  { max-width: 60px; display: inline-block; }
+.rulepoints-box .completion-point-row  { background-color: #fff; padding: 0px 15px; }
+.rulepoints-box .completion-point-row .heads { background-color: #d4d3d3; }
+.rulepoints-box .completion-point-row h5 { margin-bottom: 0; font-size: 16px; }
+.rulepoints-box .completion-point-row .removepointrow, .rulepoints-box .completion-point-row .deletepointrow { font-size: 18px; }
+.rulepoints-box .rulesetfields { padding: 0 15px; }
+.rulepoints-box .rulesetfields .row .col-md-3 { display: none; }
+.rulepoints-box .rulesetfields .row .col-md-9 { max-width: 100%; flex: 0 0 100%; justify-content: center; }
+.rulepoints-box .rulesetfields .perhours-points > .row { width: 50%; display: inline-block; margin: 0; }
+.program-setup-container .userenrol-btn .form-group { display: inline-block; }
+.program-setup-container .userenrol-btn .btn { margin: 0 10px 0 0 !important; }
+
+/*** New Style start here ***/
+#pointdashboard-bg { background-image: url([[pix:local_learningpointsystem|dashboard-background]]); background-repeat: no-repeat;
+                     background-position: center; background-size: cover; background-attachment: fixed; }
+#pointdashboard-bg .page-bg-overlay { background-color: rgba(1,78,149,0.5);display: block; width: 100%; height: 100%;
+                                      top: 70px; left: 0; right: 0; bottom: 0; position: fixed; z-index: 0; }
+#pointdashboard-bg #page-wrapper { position: relative; z-index: 1; }
+#pointdashboard-bg #page-footer { position: relative; z-index: 1; }
+.db-page-title { font-family: 'Roboto', sans-serif; color: #333; margin-bottom: 20px; margin-top: 5%;}
+/* .db-page-title::after { content: ""; display: inline-block; background-color: #faa519; height: 3px; width: 60px; bottom: 5px; position: relative; } */
+.db-page-title h2 { font-size: 48px; font-weight: 700; margin-bottom: 0; color: #2459A5; }
+.db-page-title h2 > span { font-weight: 400; color: #faa519; }
+.db-page-title p { color: #2459A5; font-size: 20px; display: inline-block; margin: auto; margin-bottom: 0; margin-top: 5px;}
+.db-page-title p::after { display: block; content: ""; border-bottom: 2px solid #FD882A; width: 80%; margin: auto; margin-bottom: 5px; }
+html[theme="default-dark"] .db-page-title p {color: #fff; font-size: 20px; display: inline-block; margin: auto; margin-bottom: 0; margin-top: 5px; }
+html[theme="default-dark"] .db-page-title p::after { display: block; content: ""; border-bottom: 2px solid #FD882A; width: 80%; margin: auto; margin-bottom: 5px; }
+html[theme="mitosis-light"] .db-page-title p { color: #2459A5; font-size: 20px; display: inline-block; margin: auto; margin-bottom: 0; margin-top: 5px; }
+html[theme="mitosis-light"] .db-page-title p::after { display: block; content: ""; border-bottom: 2px solid #FD882A; width: 80%; margin: auto; margin-bottom: 5px; }
+html[theme="mitosis-dark"] .db-page-title p {color: #fff; font-size: 20px; display: inline-block; margin: auto; margin-bottom: 0; margin-top: 5px; }
+html[theme="mitosis-dark"] .db-page-title p::after { display: block; content: ""; border-bottom: 2px solid #FD882A; width: 80%; margin: auto; margin-bottom: 5px; }
+.programname-heading { font-family: 'Teko', sans-serif; font-size: 32px; color: #fff; }
+.used-region-side-pre .dashboardTab-contaner { margin: 0; }
+.dashboardTab-contaner .nav-tabs { border: none; margin: 0; background: none; gap: 1.5rem;}
+.dashboardTab-contaner .nav-tabs .nav-item { margin-bottom: 0; }
+.dashboardTab-contaner .nav-tabs .nav-link { border: none; background-color: #d1d5db !important; color: #fff; position: relative; padding: .5rem 1.6rem; }
+/* .dashboardTab-contaner .nav-tabs .nav-item:first-child .nav-link { border-bottom-left-radius: 5px; border-top-left-radius: 5px; border: 1px solid #2a61b4;} */
+html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-item .nav-link { 
+  background: linear-gradient(180deg, #F7F7F7 0%, #DCDCDC 100%); 
+  border: 1px solid #666;
+  border-radius: 35px;
+      padding: 18px 36px !important;
+  color: #333 !important;
+
+}
+html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-item .nav-link.active::before,
+html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-item .nav-link:hover::before,
+html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-item .nav-link::before {
+        content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 156 43'%3E%3Crect width='156' height='43' rx='20' fill='%23F5F5F5' fill-opacity='0.2'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    pointer-events: none;
+    z-index: 1;
+    border: 1px solid #fff;
+    border-radius: 35px;
+    width: calc(100% - 20px);
+    height: calc(100% - 16px);
+    margin: auto;
+        box-shadow: inset 4px 2px 20px 1px rgb(0, 0, 0, 0.1);
+}
+html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-item .nav-link.active > *,
+html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-item .nav-link:hover > * {
+    position: relative;
+    z-index: 2;
+}
+
+html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-item .nav-link.active, html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-item .nav-link:hover{
+  background: linear-gradient(180deg, #A4CEF7 0%, #2385F5 100%);
+  border: 1px solid #666;
+  border-radius: 35px;
+    color: #fff !important;
+ }
+ html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-item .nav-link.active img, html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-item .nav-link:hover img{
+    filter: brightness(0) invert(1);
+ }
+/* .dashboardTab-contaner .nav-tabs .nav-item:last-child .nav-link { border-bottom-right-radius: 5px; border-top-right-radius: 5px; border: 1px solid #2a61b4;} */
+.dashboardTab-contaner .nav-tabs .nav-link.active, .dashboardTab-contaner .nav-tabs .nav-item.show .nav-link,
+.dashboardTab-contaner .nav-tabs .nav-link:hover, .dashboardTab-contaner .nav-tabs .nav-link:focus { background-color: #2a61b4 !important; color: #fff !important; }
+html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-link:hover, html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-link:focus { background-color: #fff0; color: #fff !important; }
+/* .dashboardTab-contaner .nav-tabs .nav-link.active:after {
+    display: inline-block; content: ""; 
+} */
+html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-link.active:after {
+    background: linear-gradient(0deg, #2459A5 0%, #F8F8F8 100%); 
+    box-shadow: -2px -2px 2px 0px #00000011, -1px -1px 1px 0px #00000022, 2px  2px  2px 0px #FFFFFF11, 1px  1px  1px 0px #FFFFFF22;
+}
+.dashboardTab-contaner .nav-tabs .nav-link .tab-label { font-family: "Roboto Condensed", sans-serif; font-size: 24px; font-weight: 400; margin-left: 5px; vertical-align: middle; text-align: left; line-height: 22px; }
+.dashboardTab-contaner .nav-tabs .nav-link .tab-label span { display: block; font-size: 17px; font-weight: 600; }
+.dashboardTab-contaner .training-set-box { padding: 20px;  border-radius: 20px;
+                                           width: 350px; margin: auto; margin-top: 1rem;  height: 375px;}
+#badges .training-set-box {min-height: 375px;
+    max-height: 375px;
+    padding: 20px !important;
+    padding-top: 40px !important;}
+/* .dashboardTab-contaner .training-set-box.disabled { filter: opacity(0.5); } */
+html[theme="default-dark"] .dashboardTab-contaner .training-set-box{background-color: #d7e9ff;}
+html[theme="mitosis-light"] .dashboardTab-contaner .training-set-box{
+  background-image: url("data:image/svg+xml,%3Csvg%20width='344'%20height='368'%20viewBox='0%200%20344%20368'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3E%3Cpath%20d='M16%201H118.59C123.635%201.00013%20128.363%203.5675%20131.582%207.56543C134.494%2011.1828%20138.413%2015.5724%20142.676%2019.0068C146.721%2022.2655%20150.212%2024.0101%20152.847%2024.9424L153.009%2025H328C336.284%2025%20343%2031.7157%20343%2040V352L342.995%20352.387C342.79%20360.492%20336.155%20367%20328%20367H16C7.71573%20367%201%20360.284%201%20352V16C1%207.71573%207.71573%201%2016%201Z'%20fill='%23D7E9FF'%20fill-opacity='0.3'%20stroke='%232459A5'%20stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: center;
+  border-radius: 12px; /* optional */
+  overflow: hidden;
+}
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box{background: radial-gradient(circle,rgba(0, 59, 206, 1) 0%, rgba(5, 14, 49, 1) 100%); overflow:hidden; position:relative;}
+.dashboardTab-contaner .training-set-box h2.setname { color: #2f2f2f; min-height: 14px; font-family: "Roboto Condensed", sans-serif; font-size: 24px; font-weight: 500;  position: relative; margin-top: 15px;}
+.dashboardTab-contaner .training-set-box h2 i.setinstruction { color: #005b66; font-size: 18px; right: 0; top: 0; margin-left: 5px}
+.dashboardTab-contaner .training-set-box .duration { color: #333; margin-top: 0.3rem;  margin-bottom: 0; text-transform: capitalize; font-weight: 600; font-family: "Roboto Condensed", sans-serif; font-size: 16px;}
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box .duration { color: #fdfdfd; margin-top: 0.3rem;  margin-bottom: 0; text-transform: capitalize; font-weight: 600; font-family: "Roboto Condensed", sans-serif; font-size: 16px;}
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box .duration .fa{ color: #fdfdfd; }
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box .duration img{ filter: brightness(4.5);}
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box img.setinstruction { filter: invert(1);}
+/* .dashboardTab-contaner .training-set-box .hours {
+    font-family: 'Roboto Slab', serif; font-size: 80px; text-transform: uppercase; font-weight: 700; color: #014e95;  padding-top: 0px;
+    background-repeat: no-repeat; background-position: center;background-size: 90px;
+    height: 90px; margin-top: 15px; line-height: 92px;
+} */
+.dashboardTab-contaner .training-set .instruction hr{width: 216px;}
+.dashboardTab-contaner .training-set-box .instruction { color: #333; margin: 0; min-height: 42px; font-size: 14px;}
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box .instruction { color: #fdfdfd; padding: 0 15px; margin: 0; min-height: 42px; margin-top: 15px;}
+.dashboardTab-contaner .training-set-box .point-earned { margin: 0; font-family: 'Roboto', sans-serif; color: #2f2f2f;}
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box .point-earned { margin: 0; font-family: 'Roboto', sans-serif; color: #fdfdfd; margin-top: 10px;}
+.dashboardTab-contaner .training-set-box .point-earned span { color: #fff; }
+.dashboardTab-contaner .training-set-box .point-earned span b { font-size: 22px; color: #333;}
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box .point-earned span b { font-size: 22px; color: #fdfdfd;}
+.dashboardTab-contaner .training-set-box hr, .dashboardTab-contaner .training-set-box-details hr { margin-top: 0.4rem; margin-bottom: 0.4rem; width: 216px;}
+
+.dashboardTab-contaner .setcourses-display-data { margin-top: -2.25rem; }
+.back-tabs { font-size: 22px; font-family: "Teko",sans-serif; text-transform: uppercase; margin-right: 4px;}
+.back-tabs a, .back-tabs a:link, .back-tabs a:visited { color: #333; }
+.back-tabs a:hover, .back-tabs a:active { color: #000; }
+.dashboardTab-contaner .training-set-box-details { border: 1px solid #98CDF9; border-radius: 20px; border-top-left-radius: 0px; padding: 15px; text-align: left; background-color: #fff; filter: drop-shadow(0px 0px 0px rgba(0, 0, 0, 0));}
+html[theme="default-dark"] .db-myteam-progress, html[theme="default-dark"]  .db-program-progress, html[theme="default-dark"] .dashboardTab-contaner .training-set-box-details{background-color: #d7e9ff;}
+html[theme="mitosis-light"] .db-myteam-progress, html[theme="mitosis-light"]  .db-program-progress, html[theme="mitosis-light"] .dashboardTab-contaner .training-set-box-details{background-color: #D7E9FF4D;;}
+html[theme="mitosis-dark"] .db-myteam-progress, html[theme="mitosis-dark"]  .db-program-progress, html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box-details{background: radial-gradient(circle,rgba(0, 59, 206, 1) 0%, rgba(5, 14, 49, 1) 100%); overflow:hidden; position:relative;}
+html[theme="mitosis-dark"] .db-myteam-progress .fa.fa-square-o, html[theme="mitosis-dark"]  .db-program-progress .fa.fa-square-o, html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box-details .fa.fa-square-o{color: #fdfdfd;}
+.dashboardTab-contaner .training-set-box-details .set-title { font-family: "Roboto Condensed", sans-serif; font-size: 32px; font-weight: 500; margin-bottom: 0; }
+html[theme="default-dark"] .dashboardTab-contaner .training-set-box-details .set-title { font-family: "Roboto Condensed", sans-serif; font-size: 32px; font-weight: 500; margin-bottom: 0; color: #333;}
+.dashboardTab-contaner .training-set-box-details .duration, .dashboardTab-contaner .training-set-box-details .point-earned { color: #777; font-size: 16px; margin-right: 0.8rem; margin-bottom: 0; font-family: 'Roboto Condensed';}
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box-details .duration, html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box-details .point-earned { color: #fdfdfd; font-size: 16px; margin-right: 0.8rem; margin-bottom: 0; font-family: 'Roboto Condensed';}
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box-details .duration i, html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box-details .point-earned span{ color: #fdfdfd;}
+.dashboardTab-contaner .training-set-box-details .point-earned span { color: #faa518; }
+.dashboardTab-contaner .training-set-box-details .point-earned span b { font-size: 16px; }
+.dashboardTab-contaner .training-set-box-details .hours { font-family: "Roboto Condensed", sans-serif; font-size: 20px;  font-weight: 400; color: #929292; margin-bottom: 0; }
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box-details .hours { font-family: "Roboto Condensed", sans-serif; font-size: 20px;  font-weight: 400; color: #fdfdfd; margin-bottom: 0; }
+.dashboardTab-contaner .training-set-box-details .hours span { font-size: 32px; color: #faa518; }
+.training-set-box-details .courses-header { font-family: 'Roboto Condensed', sans-serif;  font-size: 20px; color: #aeaeae; }
+html[theme="mitosis-dark"] .training-set-box-details .courses-header { font-family: 'Roboto Condensed', sans-serif;  font-size: 20px; color: #fdfdfd; }
+.training-set-box-details .card { border: none; }
+.training-set-box-details .card-header { padding: 0rem; border-bottom: none; background: #EFEFEF;}
+html[theme="default-dark"] .training-set-box-details .card-header { background: #fff;}
+html[theme="mitosis-light"] .training-set-box-details .card-header { background: #C9E5FF;}
+html[theme="mitosis-dark"] .training-set-box-details .card-header { background: #0004;}
+.training-set-box-details .card-header .course-name { margin: 0; font-size: 1rem; padding: 0.5rem; cursor: pointer; font-family:'Roboto Condensed', sans-serif;}
+html[theme="default-dark"] .training-set-box-details .card-header .course-name { margin: 0; font-size: 1rem; padding: 0.5rem; cursor: pointer; font-family:'Roboto Condensed', sans-serif; color: #333;}
+.training-set-box-details .card-header .course-name .fa { display: none; }
+.training-set-box-details .card-header .course-name[aria-expanded="true"] .fa-chevron-circle-down { display: inline-block; }
+.training-set-box-details .card-header .course-name[aria-expanded="false"] .fa-chevron-circle-right { display: inline-block; }
+.training-set-box-details .card-body { border: 1px solid rgba(0,0,0,.125); padding: 1rem 0; }
+html[theme="mitosis-dark"] .training-set-box-details .card-body { border: 1px solid #f5f5f5; padding: 1rem 0; }
+.training-set-box-details .activity-list .activity-duration { color: #aaa; }
+.training-set-box-details .sub-set-title { font-family: 'Roboto Condensed', sans-serif; font-size: 24px; }
+html[theme="default-dark"] .training-set-box-details .sub-set-title { font-family: 'Roboto Condensed', sans-serif; font-size: 24px; color: #333;}
+
+.dashboardTab-contaner .training-set-box .badges-points { background: #F9F9F980; display: grid; place-items: center; position: relative; text-align: center; font-family: 'Roboto', sans-serif; color: #f9a51a; font-size: 18px;  border-radius: 10px; width: 174px; height: 147px; margin-top: 1rem; border: 2px solid #2459A5; box-shadow: 0px 0.74px 1.48px 0px #D7E9FF inset;}
+.dashboardTab-contaner .training-set-box.disabled .badges-points {
+  display: grid; 
+  place-items: center; 
+  position: relative; 
+  text-align: center; 
+  font-family: 'Roboto', 
+  sans-serif; 
+  color: #f9a51a; font-size: 18px;  border-radius: 10px; width: 174px; height: 147px; margin-top: 10px;}
+/* html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box.disabled .badges-points {display: grid; place-items: center; position: relative; text-align: center; font-family: 'Roboto', sans-serif; color: #f9a51a; font-size: 18px; background: radial-gradient(50% 50% at 50% 50%, rgba(233, 233, 233, 0.933333) 0%, #868686 100%); border-radius: 10px; width: 174px; height: 147px; margin-top: 1rem;} */
+/* html[theme="default-dark"] .dashboardTab-contaner .training-set-box.disabled .badges-points {display: grid; place-items: center; position: relative; text-align: center; font-family: 'Roboto', sans-serif; color: #f9a51a; font-size: 18px; background: radial-gradient(50% 50% at 50% 50%, rgba(233, 233, 233, 0.933333) 0%, #868686 100%); border-radius: 10px; width: 174px; height: 147px; margin-top: 1rem;} */
+.dashboardTab-contaner .training-set-box .badges-points img { position: relative; z-index: 9; min-height: 104px; max-width: 85px; }
+/* .dashboardTab-contaner .training-set-box .badges-points.badgedisable img,
+.dashboardTab-contaner .training-set-box .badges-points.notconfig img { opacity: 0.2; } */
+.dashboardTab-contaner .training-set-box .instruction-badges { font-family: 'Roboto Condensed'; font-size: 20px; font-weight: 400; color: #333; padding: 0 15px; margin: 0; }
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box .instruction-badges { font-family: 'Roboto Condensed'; font-size: 20px; font-weight: 400; color: #fdfdfd; padding: 0 15px; margin: 0; }
+.dashboardTab-contaner .training-set-box .instruction-badges span{ color: #FD882A; font-weight: 500;}
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box .instruction-badges span{ color: #fdfdfd; font-weight: 500;}
+html[theme="mitosis-dark"] table thead tr{color: #fdfdfd;}
+html[theme="mitosis-dark"] table thead th{border-bottom: #fff0 solid 1px;}
+.myteamprogress-btn { margin-top: -35px; }
+#page-local-learningpointsystem-myteamprogress .bredcrumb-box, #page-local-learningpointsystem-teamuser .bredcrumb-box,
+#page-local-learningpointsystem-programusers .bredcrumb-box { display: none; }
+.db-myteam-progress, .db-program-progress { background: #D7E9FF4D; 
+  /* clip-path: polygon( 0% 0%, 120px 0px, 160px 20px, 100% 20px, 100% 100%, 0% 100% );  */
+  border-radius: 1rem; filter: drop-shadow(0px 0px 0px rgba(0, 0, 0, 0.0));
+border: 1px solid #98cdf9; border-top-left-radius: 0px; overflow: visible !important;}
+  .db-myteam-progress::after, .db-program-progress::after {
+    content: "";
+    position: absolute;
+    top: -25px;
+    left: -1px;
+    width: 158px;
+    height: 25px;
+    background-image: url("data:image/svg+xml,%3Csvg%20width='158'%20height='25'%20viewBox='0%200%20158%2025'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3E%3Cpath%20d='M16%200.5H118.59C123.808%200.50013%20128.672%203.15349%20131.972%207.25195C134.874%2010.8568%20138.766%2015.215%20142.988%2018.6172C147.032%2021.8749%20150.504%2023.5935%20153.092%2024.499H0.5V16C0.5%207.57345%207.22424%200.717247%2015.5996%200.504883L16%200.5Z'%20fill='%23D7E9FF'%20fill-opacity='0.3'%20stroke='url(%23paint0_linear_2661_4725)'/%3E%3Cdefs%3E%3ClinearGradient%20id='paint0_linear_2661_4725'%20x1='-10.3308'%20y1='-1.30597'%20x2='-2.03172'%20y2='53.1201'%20gradientUnits='userSpaceOnUse'%3E%3Cstop%20stop-color='%2398CDF9'/%3E%3Cstop%20offset='1'%20stop-color='%2398CDF9'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: contain;
+    pointer-events: none; }
+.db-myteam-progress p, .db-program-progress p{color: #666;}
+html[theme="mitosis-dark"]  .db-myteam-progress p, html[theme="mitosis-dark"]  .db-program-progress p{color: #fdfdfd;}
+/* .db-myteam-progress p::before, .db-program-progress p::before{  content: ""; display: inline-block; width: 8px; height: 8px; background-color: #66D95C; border-radius: 50%; margin-right: 8px; } */
+.db-myteam-progress .table, .db-program-progress .table { margin-bottom: 0; color:#333; border-collapse: separate; border-spacing: 0 4px;}
+html[theme="mitosis-dark"] .db-myteam-progress .table, html[theme="mitosis-dark"] .db-program-progress .table { margin-bottom: 0; color:#fdfdfd;}
+.db-myteam-progress .table th, .db-program-progress .table th { padding: .5rem .4rem; font-family: 'Roboto', sans-serif; font-size: 16px; font-weight: 500; border-top: none; }
+.table td{border-top: 1px solid #fff0 !important;}
+html[theme="mitosis-dark"] .table td{border-top: 1px solid #efefef !important;}
+.db-myteam-progress .table td { padding: 0 .4rem; background-color: #efefef;}
+html[theme="mitosis-light"] .db-myteam-progress .table td { background-color: transparent;}
+html[theme="default-dark"] .db-myteam-progress .table td { background-color: transparent;}
+.db-program-progress .table td { padding: .4rem; background-color: #EFEFEF;}
+html[theme="mitosis-dark"] .db-program-progress .table td { background-color: #fff0;}
+html[theme="mitosis-light"] .db-program-progress .table td { background-color: #C9E5FF;}
+html[theme="default-dark"] .db-program-progress .table td { background-color: #ECF6FF; }
+.db-program-progress .table thead { padding: .4rem; border-bottom: 1px solid #333; background-color: #fff;}
+html[theme="mitosis-light"] .db-program-progress .table thead, html[theme="default-dark"] .db-program-progress .table thead {  background-color: transparent;}
+html[theme="mitosis-dark"] .db-program-progress .table thead {  background-color: transparent;}
+#page-local-learningpointsystem-programusers .db-program-progress .table tbody > tr:first-of-type td,
+#page-local-learningpointsystem-trainingactivelearners .db-program-progress .table tbody > tr:first-of-type td
+{background-color: transparent;}
+.db-myteam-progress .teamlevel { border-left: 1px dotted #acacac; display: inline-block; padding: 7px 5px; }
+.db-myteam-progress table td .teamlevel { margin-left: 0; border-left: none;  }
+.db-myteam-progress table td table td .teamlevel { margin-left: 25px; border-left: 1px dotted #acacac; }
+.db-myteam-progress table td table td table td .teamlevel { margin-left: 50px; border-left: 1px dotted #acacac; }
+.db-myteam-progress table td table td table td table td .teamlevel { margin-left: 75px; border-left: 1px dotted #acacac; }
+.db-myteam-progress table td table td table td table td table td .teamlevel { margin-left: 100px; border-left: 1px dotted #acacac; }
+.db-myteam-progress table td table td table td table td table td table td .teamlevel { margin-left: 125px; border-left: 1px dotted #acacac; }
+.db-myteam-progress table td table td table td table td table td table td table td .teamlevel { margin-left: 150px; border-left: 1px dotted #acacac; }
+.db-myteam-progress table td table td table td table td table td table td table td table td .teamlevel { margin-left: 175px; border-left: 1px dotted #acacac; }
+.db-myteam-progress .table td i.fa-sitemap { margin-right: 5px; }
+.db-myteam-progress .table td i.fa-check, .db-program-progress .table td i.fa-check { font-size: 16px; color: #679223; }
+.db-myteam-progress .table td i.fa-times, .db-program-progress .table td i.fa-times { font-size: 16px; color: #ff0000; }
+.db-myteam-progress .table td.child-ajax { padding: 0; border: none; }
+.db-myteam-progress .table td.child-ajax .spinner { width: 20px; height: 20px; margin-top: 10px; margin-bottom: 10px; }
+.db-myteam-progress .haschild:hover { cursor: pointer; }
+/*** End here ***/
+
+.db-leaderboard-container .userinfoblock { text-align: center; }
+.db-leaderboard-container .userinfoblock > a { display: inline-block; border-radius: 50px; overflow: hidden; border: 1px solid #ddd; }
+.db-leaderboard-container .userinfoblock h3 { font-family: "Roboto",sans-serif; font-size: 20px; font-weight: 600; }
+.db-leaderboard-container .userinfoblock p { margin-bottom: 0; }
+.db-leaderboard-container .userinfoblock .fa { margin-right: 5px; }
+.db-leaderboard-container .points-data { display: none !important; font-size: 24px; display: inline-block; background-color: #9c9c9c; padding: 10px 30px; color: #fff; border-radius: 10px; }
+.db-leaderboard-container .points-data .fa { margin-right: 10px; font-size: 56px; vertical-align: top; }
+.db-leaderboard-container .points-data > span { display: inline-block; line-height: 28px; }
+.db-leaderboard-container .program { padding: 10px; background-color: #e8e8e8; margin-top: 10px; text-align: center; }
+.db-leaderboard-container .program label { font-weight: 600; }
+.db-leaderboard-container .program-header { font-family: "Roboto",sans-serif; font-size: 16px; font-weight: 400; color: #000; border-bottom: 1px solid #9c9c9c; }
+.db-leaderboard-container .program-header .first { font-weight: 600; }
+.db-leaderboard-container .mytrainig-list .card { border: none; background: none; }
+.db-leaderboard-container .mytrainig-list .card-header { border: none; background: none; padding: .5rem 0; }
+.db-leaderboard-container .mytrainig-list .card-header h5 { display: inline-block; }
+.db-leaderboard-container .mytrainig-list .card-header h5:not(.collapsed) > .fa:before { content: "\f13a" }
+.db-leaderboard-container .mytrainig-list .card-header h5 > .fa { margin-right: 8px; font-size: 18px; font-weight: 600; }
+.db-leaderboard-container .mytrainig-list .card-header .status-item .fa.fa-check-square-o { color: #faa519; font-weight: 200; }
+.db-leaderboard-container .mytrainig-list .card-header button.set-instruction { padding: 0; margin-left: 10px; background: none; border: none; color: #e99a17; }
+.db-leaderboard-container .mytrainig-list .card-header button.set-instruction:focus { outline: none; box-shadow: none; }
+.db-leaderboard-container .mytrainig-list .card-body { padding: 1rem 1.8rem; }
+.db-leaderboard-container .mytrainig-list .coursename { font-weight: 600; }
+.db-leaderboard-container .mytrainig-list .coursename .fa { margin-right: 10px; }
+.db-leaderboard-container .mytrainig-list ul.activity-list { background-color: #fff; padding: 10px 15px 10px 20px; margin-top: 10px; margin-left: 18px; list-style: none; }
+.db-leaderboard-container .mytrainig-list .card-header .fa { margin-right: 6px; font-size: 18px; }
+.db-selectprogrambox label { color: #2459A5; font-size: 18px; }
+html[theme="default-dark"] .db-selectprogrambox label { color: #fff; font-size: 18px; }
+html[theme="mitosis-light"] .db-selectprogrambox label { color: #2459A5; font-size: 18px; }
+html[theme="mitosis-dark"] .db-selectprogrambox label { color: #fff; font-size: 18px; }
+.db-myteamearnpoint { font-style: italic; }
+.db-myteamearnpoint label { font-style: normal; font-size: 24px; font-weight: bold; color: #333; }
+.db-myteamearnpoint span { color: #faa519; }
+table.mytamtable { background-color: #fff; }
+.db-myteamdashboard label { font-weight: bold; }
+.report-dlink a, .report-dlink a:link, .report-dlink a:visited, .report-dlink a:hover { color:#faa519; }
+/* .report-dlink a:hover, .report-dlink a:active { color:#fff; } */
+.notice-popup-content { max-height: 320px; overflow-y: auto; }
+input.form-control , .custom-select{background-color: #fff;}
+html[theme="default-dark"] input.form-control ,html[theme="default-dark"]  .custom-select{background-color: #D7E9FF;}
+html[theme="mitosis-dark"] input.form-control ,html[theme="mitosis-dark"]  .custom-select{background-color: #D7E9FF;}
+@media (max-width: 1299px) {
+  .dashboardTab-contaner .training-set-box{scale: 0.8;}
+}
+@media (min-width: 1199px) {
+    /* .dashboardTab-contaner, empty-region-side-pre .dashboardTab-contaner { margin: 0 100px; } */
+}
+@media (min-width: 1024px) {
+}
+@media (max-width: 992px) {
+    .dashboardTab-contaner .training-set-box h2 { font-size: 18px; }
+}
+@media (max-width: 768px) {
+    .db-page-title { margin-top: 0; margin-bottom: 10px; }
+    .dashboardTab-contaner .training-set-box h2 { min-height: auto; }
+    #pointdashboard-bg .page-bg-overlay { top: 0; }
+}
+@media (min-width: 767px) {
+}
+@media (max-width: 480px) {
+    .dashboardTab-contaner .nav-tabs .nav-link { padding: .5rem 1.3rem; }
+    .dashboardTab-contaner .nav-tabs .nav-link img { max-height: 48px; }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .dashboardTab-contaner .training-set-box{
+        height: 310px;
+        width: 310px;
+    }
+    .dashboardTab-contaner .training-set-box .instruction{
+        font-size: 12px;
+    }
+    .dashboardTab-contaner .training-set-box .instruction{
+        margin-top: 8px
+    }
+    .dashboardTab-contaner .training-set-box hr, 
+    .dashboardTab-contaner .training-set-box-details hr{
+        margin-top: 0.3rem;
+        margin-bottom: 0.1rem;
+    }
+}
+
+/* .dashboardTab-contaner .training-set-1 {
+    background-color: #fddd39 !important;
+}
+
+.dashboardTab-contaner .training-set-2 {
+    background-color: #facba9 !important;
+}
+
+
+.dashboardTab-contaner .training-set-3 {
+    background-color: #d9e0f4 !important;
+} */
+
+
+.dashboardTab-contaner .training-set-box h2.setname{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width:40%;
+}
+.dashboardTab-contaner #points .training-set-box h2.setname{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width:90%;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+.dashboardTab-contaner .training-set-box > a{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+/* html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-link.active,html[theme="mitosis-light"]  .dashboardTab-contaner .nav-tabs .nav-item.show .nav-link, 
+html[theme="mitosis-light"]  .dashboardTab-contaner .nav-tabs .nav-link:hover, html[theme="mitosis-light"] .dashboardTab-contaner .nav-tabs .nav-link:focus{
+background-color: #fdfdfd !important;
+    color: #333 !important;
+} */
+.dashboardTab-contaner .training-set-box .instruction {
+    display: flex;
+    text-align: left;
+    line-height: 18px;
+    align-items: center;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+#page-local-learningpointsystem-classes-enrol .userenrol-btn .femptylabel > div.col-form-label {
+    display: none !important;
+}
+.badges_not_assigned{
+    width: 80%;
+    margin: auto;
+    border-radius: 30px;
+}
+
+.users-training-report{
+    position: absolute;
+    width: 100%;
+    left: 0;
+    margin-top: -30px;
+}
+html[theme="default-dark"] .users-training-report{
+  background-color: rgb(0 0 0 / .15) !important; backdrop-filter: blur(5px);
+}
+html[theme="mitosis-light"] .users-training-report{
+  background-color: rgba(255, 255, 255, 0.5) !important;
+  border-bottom: 1px solid #96C4F2;
+}
+html[theme="mitosis-dark"] .users-training-report{
+  background-color: rgb(255 255 255 / .15) !important; backdrop-filter: blur(5px);
+}
+.users-training-report .btn-header-custom.active{background-color: #2459A5 !important; color: #fff !important;}
+html[theme="default-dark"] .users-training-report .btn-header-custom.active, html[theme="mitosis-dark"] .users-training-report .btn-header-custom.active{background-color: #FD882A !important; color: #fff !important; border: none !important;}
+.btn-header-custom {color: #1d2125 !important; background-color: #D7E9FF !important; border-color: #4DA1EF !important;}
+html[theme="mitosis-dark"] .btn-header-custom {color: #FDFDFD !important; background-color: rgba(239, 239, 239, 0.3) !important; border-color: #F6F6F6 !important;}
+
+.btn-header-custom {
+  position: relative;
+  overflow: hidden;
+  transition: color 0.4s ease;
+}
+
+.btn-header-custom::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  background-color: #2459A5;
+  border-radius: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.btn-header-custom::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  background-color: #2459A5;
+  border-radius: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.btn-header-custom:nth-child(even)::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  background-color: #F5A232;
+  border-radius: 50%;
+  transform: translateY(-49%);
+  pointer-events: none;
+}
+.btn-header-custom:nth-child(even)::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  background-color: #F5A232;
+  border-radius: 50%;
+  transform: translateY(-49%);
+  pointer-events: none;
+}
+
+
+.btn-header-custom::before {
+  left: -20px;
+  transform: translate(-50%, -50%);
+}
+
+.btn-header-custom::after {
+  right: -20px;
+  transform: translate(50%, -50%);
+}
+
+.btn-header-custom:hover {
+  color: #ffffff !important;
+  background-color: #fff0 !important;
+}
+
+.btn-header-custom:hover::before {
+  animation: criss-cross-left 0.8s both alternate;
+}
+
+.btn-header-custom:hover::after {
+  animation: criss-cross-right 0.8s both alternate;
+}
+
+/* Animations */
+@keyframes criss-cross-left {
+  0% {
+    left: -20px;
+    width: 20px;
+    height: 20px;
+  }
+  50% {
+    left: 50%;
+    width: 20px;
+    height: 20px;
+  }
+  100% {
+    left: 48%;
+    width: 350px;
+    height: 350px;
+    z-index: -1;
+  }
+}
+
+@keyframes criss-cross-right {
+  0% {
+    right: -20px;
+    width: 20px;
+    height: 20px;
+  }
+  50% {
+    right: 50%;
+    width: 20px;
+    height: 20px;
+  }
+  100% {
+    right: 50%;
+    width: 350px;
+    height: 350px;
+    z-index: -1;
+  }
+}
+.btn-header-custom {
+  position: relative;
+  z-index: 1;
+}
+
+.btn-header-custom span,
+.btn-header-custom {
+  position: relative;
+  z-index: 2;
+}
+
+.btn-header-custom::before,
+.btn-header-custom::after {
+  z-index: 0;
+}
+.btn-header-custom {
+  overflow: hidden;
+}
+
+
+@media (max-width: 767.98px) {
+  .users-training-report {
+    position: absolute;
+    width: calc(100% - 70px);
+    left: 70px;
+    margin-top: -30px;
+  }
+  .btn-header-custom {font-size: 10px !important;}
+  .dashboardTab-contaner .nav-tabs{background-color: #fff0 !important;}
+  .db-page-title {
+    margin-top: 45px !important;
+    margin-bottom: 10px;
+  }
+  .db-page-title h2 {
+    font-size: 36px;
+  }
+  .db-page-title p{font-size: 16px !important;}
+  html[theme="mitosis-light"] body .mainmenu-container {
+    background-color: #fff!important;
+  }
+  html[theme="mitosis-dark"] body .mainmenu-container {
+    background: radial-gradient(216.41% 138.57% at 1.25% 1.46%,#152B62 0%,#13151A 100%) !important;
+  }
+}
+
+.progress-container {
+  width: 150px;
+  height: 150px;
+  position: relative;
+}
+
+.progress-svg {
+  transform: rotate(-90deg);
+}
+
+.progress-bg,
+.progress-bar {
+  fill: none;
+  stroke-width: 10;
+}
+
+.progress-bg {
+  stroke: #e6e6e6;
+}
+
+.progress-bar {
+  stroke-linecap: round;
+  stroke-dasharray: 377;
+  stroke-dashoffset: 377;
+  transition: stroke-dashoffset 0.5s ease;
+}
+.training-set-box .bar, .training-set-box h2.setname{
+  color: #2459a5 !important;
+  stroke: #2459a5;
+}
+.training-set-box .instruction-image {
+  margin-right: 1rem;
+  background-color: #2459a5 !important;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+}
+.training-set-1 .bar,  .training-set-1 h2.setname{
+  color: #2459a5 !important;
+  stroke: #2459a5;
+}
+.training-set-2 .bar , .training-set-2 h2.setname{
+  color: #FD882A !important;
+  stroke: #FD882A;
+}
+.training-set-3 .bar,  .training-set-3 h2.setname{
+  color: #008000 !important;
+  stroke:#008000;
+}
+.training-set-1 .instruction-image {
+  background-color: #2459a5 !important;
+}
+.training-set-2 .instruction-image {
+  background-color: #FD882A !important;
+}
+.training-set-3 .instruction-image {
+  background-color: #008000 !important;
+}
+.pagelayout-pointdashboard .progress-text { color: #333; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-weight: bold; font-size: 24px;}
+html[theme="mitosis-dark"] .pagelayout-pointdashboard .progress-text { color: #fdfdfd; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-weight: bold; font-size: 24px;}
+.db-selectprogrambox .singleselect{
+  margin-left: 1rem;
+  width: 50%;
+}
+form#selectprogram{
+  place-content: center;
+  width: 100%;
+}
+div[aria-labelledby="badges-tab"] .setname{color: #333 !important;}
+html[theme="mitosis-dark"] .dashboardTab-contaner .training-set-box h2.setname { color: #fdfdfd !important; min-height: 14px; font-family: "Roboto Condensed", sans-serif; font-size: 24px; font-weight: 500;  position: relative; margin-top: 25px;}
+html[theme="mitosis-dark"] .card {background-color: #fff0;}
+/* form#teamdownload, form#programuserdownload {float: right;} */
+form#teamdownload input#download, form#programuserdownload input#download {background: #2459A5; color:#fff;}
+form#programuserdownload div.fitem{ margin-top:0px !important;}
+html[theme="mitosis-light"] .dashboardTab-contaner .training-set-box-details::after{
+  content: "";
+    position: absolute;
+    top: -25px;
+    left: -1px;
+    width: 158px;
+    height: 25px;
+    background-image: url("data:image/svg+xml,%3Csvg%20width='158'%20height='25'%20viewBox='0%200%20158%2025'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3E%3Cpath%20d='M16%200.5H118.59C123.808%200.50013%20128.672%203.15349%20131.972%207.25195C134.874%2010.8568%20138.766%2015.215%20142.988%2018.6172C147.032%2021.8749%20150.504%2023.5935%20153.092%2024.499H0.5V16C0.5%207.57345%207.22424%200.717247%2015.5996%200.504883L16%200.5Z'%20fill='%23D7E9FF'%20fill-opacity='0.3'%20stroke='url(%23paint0_linear_2661_4725)'/%3E%3Cdefs%3E%3ClinearGradient%20id='paint0_linear_2661_4725'%20x1='-10.3308'%20y1='-1.30597'%20x2='-2.03172'%20y2='53.1201'%20gradientUnits='userSpaceOnUse'%3E%3Cstop%20stop-color='%2398CDF9'/%3E%3Cstop%20offset='1'%20stop-color='%2398CDF9'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: contain;
+    pointer-events: none; 
+}
+.dashboardTab-contaner .training-set-box>a:focus {
+  outline: none;
+  box-shadow: none;
+  background-color: inherit;
+}

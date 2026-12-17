@@ -1,0 +1,164 @@
+html[theme="mitosis-dark"] {
+  background-image: url([[pix:theme_fedmitosis|try]]);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  height: auto;
+  body{
+    font-family: 'Roboto', sans-serif; color: #fff; font-size: 16px; font-weight: 400; background: transparent;
+    h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+      color: #fff;
+    }
+    a, .btn-link {color: #fff;}
+    .fa {
+        color: #fff;
+    }
+    .bg-container{
+      display: none;
+    }
+    #region-main, #page.drawers .main-inner {
+        background: transparent;
+    }
+    .main-header {
+      background:  radial-gradient(216.41% 138.57% at 1.25% 1.46%, #152B62 0%, #13151A 100%);
+      border-bottom: none;
+      border-bottom: solid 4px #8BB6EF;
+      .navbar {
+        box-shadow: none;
+      }
+    }
+    .mainmenu-container {
+      background-color: transparent;
+      box-shadow: 4px 0 8px rgb(0 0 0 / .15);
+    }
+    #page-footer {
+      background-color: transparent !important;
+    }
+    .page-header-headings h1{
+      color: #fff;
+    }
+    .header-button-title{color: #fff;}
+    #block-region-content .block {
+      background-color: #fff0; 
+    }
+    .maincalendar .calendarmonth .clickable:hover {
+        background-color: #ededed;
+        color: #333;
+    }
+    .course-card{background-color: #fff;}
+    .circle {
+      z-index: -1;
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(40px);
+      opacity: 0.8;
+      width: 60%; height: 60%;
+    }
+    .circle1 {
+      background: #D7E9FF;
+      top: -10%; left: -10%;
+      animation: revolve-one 20s ease-in-out infinite;
+    }
+
+    .circle2 {
+      background: #FFE493;
+      top: -10%; right: -10%;
+      animation: revolve-two 20s ease-in-out infinite;
+    }
+
+    .circle3 {
+      background: #98CDF9;
+      bottom: -10%; right: -10%;
+      animation: revolve-three 20s ease-in-out infinite;
+    }
+
+    .circle4 {
+      background: #FFF1C7;
+      bottom: -10%; left: -10%;
+      animation: revolve-four 20s ease-in-out infinite;
+    }
+
+    @keyframes revolve-one {
+      0% { transform:  translateX(0) translateY(0);}
+      25%   { transform:  translateX(100%) translateY(0%);}
+      50% { transform: translateX(100%) translateY(100%); }
+      75% { transform:  translateX(0%) translateY(100%); }
+      100% { transform:  translateX(0) translateY(0); }
+    }
+    @keyframes revolve-two {
+      0% { transform:  translateX(0) translateY(0);}
+      25%   { transform:  translateX(0%) translateY(100%);}
+      50% { transform: translateX(-100%) translateY(100%); }
+      75% { transform:  translateX(-100%) translateY(0%); }
+      100% { transform:  translateX(0) translateY(0); } 
+    }
+    @keyframes revolve-three {
+      0% { transform:  translateX(0) translateY(0);}
+      25%   { transform:  translateX(-100%) translateY(0%);}
+      50% { transform: translateX(-100%) translateY(-100%); }
+      75% { transform:  translateX(0%) translateY(-100%); }
+      100% { transform:  translateX(0) translateY(0);}
+    }
+    @keyframes revolve-four {
+      0% { transform:  translateX(0) translateY(0);}
+      25%   { transform:  translateX(0%) translateY(-100%);}
+      50% { transform: translateX(100%) translateY(-100%); }
+      75% { transform:  translateX(100%) translateY(0%); }
+      100% { transform:  translateX(0) translateY(0); }
+    }
+    .card{ background-color: #fff0; border-color: #fff;}
+    .list-group-item-action:hover,.list-group-item-action:focus {
+        color: #495057;
+        background-color: #fff0;
+    }
+
+    .list-group-item-action:active {
+        color: #1d2125;
+        background-color: #fff0;
+    }
+
+    .list-group-item {
+        background-color: #fff0;
+    }
+    .drawer.drawer-right{
+        background: radial-gradient(216.41% 138.57% at 1.25% 1.46%, #152B62 0%, #13151A 100%);
+    }
+    .popover-region-header-text{
+        color: #333;
+    }
+    .message-app {
+        background: radial-gradient(216.41% 138.57% at 1.25% 1.46%, #152B62 0%, #13151A 100%);
+        .header-container{ 
+          color: #333;
+          a{color: #fff;}
+        }
+        .day{ color: #fff;}
+    }
+    .list-group-item.disabled,.list-group-item:disabled {
+        color: #6a737b;
+        background-color: #fff0;
+    }
+
+    .list-group-item.active {
+        color: #fff;
+        background-color: #0f6cbf;
+    }
+    /***** Table *****/
+        .generaltable, .table{color: #fff;}
+        table thead tr {
+            color: #fff;
+        }
+        .generaltable thead .sticky-column, .generaltable tbody tr:nth-of-type(even) {
+            background-color: #fff0;
+        }
+        .generaltable tbody tr:hover ,.table-hover tbody tr:hover{
+            color: #fff;
+            background-color: #fff0;
+        }
+        .generaltable .smallicon{ filter: invert(1);}
+
+    /***** End Table *****/
+    /***** course *****/
+    .course-section .sectionname>a{color: #f5f5f5;}
+  }
+}
